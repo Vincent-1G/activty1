@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#071426"/>
+  <circle cx="32" cy="32" r="24" fill="#101f3a" stroke="#ffc400" stroke-width="3"/>
+  <path d="M13 38 28 24l8 8 15-15-5 18-14 14z" fill="#e10613"/>
+  <path d="M13 38 28 24l-2 18 20-7-7 14H23z" fill="#1d70b7" opacity=".92"/>
+  <circle cx="32" cy="32" r="7" fill="#071426" stroke="#ffc400" stroke-width="2"/>
+  <text x="32" y="35.5" fill="#fff" font-family="Arial, sans-serif" font-size="8" font-weight="900" text-anchor="middle">VO</text>
+</svg>
