@@ -6,7 +6,7 @@ const activities = [
     label: "HTML FOUNDATIONS",
     description: "A first page introducing myself with a heading and the basic structure of an HTML document.",
     technologies: ["HTML"],
-    path: "Activity1/activity1.html",
+    path: "activty1/Activity1/activity1.html",
     preview: "Hello, I'm Vincent.",
     previewDetail: "My very first page"
   },
@@ -17,7 +17,7 @@ const activities = [
     label: "HTML FOUNDATIONS",
     description: "An introduction to ordered and unordered lists, with favorite fruits and places on a bucket list.",
     technologies: ["HTML", "Lists", "CSS"],
-    path: "Activity2/activity2.html",
+    path: "activty1/Activity2/activity2.html",
     preview: "A list of little things",
     previewDetail: "Favorite fruits · places to go",
     art: "photo-list"
@@ -29,7 +29,7 @@ const activities = [
     label: "HTML FOUNDATIONS",
     description: "A picture gallery arranged in rows and columns using a basic HTML table.",
     technologies: ["HTML", "Tables", "Images"],
-    path: "Activity3/activity3.html",
+    path: "activty1/Activity3/activity3.html",
     preview: "Image gallery",
     previewDetail: "Rows, columns & local images",
     art: "photo-table"
@@ -41,7 +41,7 @@ const activities = [
     label: "MULTI-PAGE WEBSITE",
     description: "A small multi-page services website with in-page navigation and separate Home, About, Services, and Contact pages.",
     technologies: ["HTML", "CSS", "iframes"],
-    path: "activity4/index.html",
+    path: "activty1/activity4/index.html",
     preview: "1 TAP SERVICES",
     previewDetail: "Home · About · Services · Contact",
     art: "service-site"
@@ -53,7 +53,7 @@ const activities = [
     label: "JAVASCRIPT",
     description: "A button-driven introduction to JavaScript functions and alert dialogs.",
     technologies: ["HTML", "JavaScript", "Events"],
-    path: "Activity5/activity5.html",
+    path: "activty1/Activity5/activity5.html",
     preview: "alert(hello);",
     previewDetail: "Click the button to say hello"
   },
@@ -64,7 +64,7 @@ const activities = [
     label: "JAVASCRIPT",
     description: "Uses a prompt to collect a name, responds to empty input, and updates page content.",
     technologies: ["HTML", "JavaScript", "DOM"],
-    path: "Activity6/activity6.html",
+    path: "activty1/Activity6/activity6.html",
     preview: "What's your name?",
     previewDetail: "Prompt · response · page update"
   },
@@ -75,7 +75,7 @@ const activities = [
     label: "JAVASCRIPT",
     description: "Enter two numbers to calculate their sum, difference, product, quotient, and remainder.",
     technologies: ["HTML", "JavaScript", "Arithmetic"],
-    path: "activity7/activity7.html",
+    path: "activty1/activity7/activity7.html",
     preview: "12 + 8 = 20",
     previewDetail: "Five operations from two inputs"
   },
@@ -86,7 +86,7 @@ const activities = [
     label: "JAVASCRIPT",
     description: "Compare for, while, and do-while loops by repeating a chosen message.",
     technologies: ["HTML", "JavaScript", "Loops"],
-    path: "activity8/activity8.html",
+    path: "activty1/activity8/activity8.html",
     preview: "for · while · do while",
     previewDetail: "Three ways to repeat an action"
   },
@@ -97,7 +97,7 @@ const activities = [
     label: "JAVASCRIPT",
     description: "Generate a random whole number from 1 to 100 and reset the display.",
     technologies: ["HTML", "JavaScript", "Math"],
-    path: "activity9/activity9.html",
+    path: "activty1/activity9/activity9.html",
     preview: "Your number is 42",
     previewDetail: "A little randomness, from 1 to 100"
   },
@@ -108,7 +108,7 @@ const activities = [
     label: "INTERACTION",
     description: "Explore how mousemove, mouseenter, and mouseover events respond to pointer movement.",
     technologies: ["HTML", "JavaScript", "DOM events"],
-    path: "activity10/actvity10.html",
+    path: "activty1/activity10/actvity10.html",
     preview: "Move your cursor",
     previewDetail: "mousemove · mouseenter · mouseover"
   },
@@ -119,7 +119,7 @@ const activities = [
     label: "INTERACTION",
     description: "Add names separated by commas or new lines, then pick one at random.",
     technologies: ["HTML", "CSS", "JavaScript"],
-    path: "activity11/activity11.html",
+    path: "activty1/activity11/activity11.html",
     preview: "And the name is...",
     previewDetail: "A simple picker for a group"
   },
@@ -130,7 +130,7 @@ const activities = [
     label: "API INTEGRATION",
     description: "Fetch a user list from JSONPlaceholder and display each user's name, email, and city.",
     technologies: ["HTML", "CSS", "Fetch API", "JSON"],
-    path: "Activity12/index.html",
+    path: "activty1/Activity12/index.html",
     preview: "Loading the directory",
     previewDetail: "Fetch · parse · render"
   },
@@ -141,7 +141,7 @@ const activities = [
     label: "INTERACTIVE MAP",
     description: "Search, browse, and explore pinned places around Manolo Fortich using an interactive map.",
     technologies: ["HTML", "CSS", "JavaScript", "Leaflet", "MapLibre"],
-    path: "Activity13/index.html",
+    path: "activty1/Activity13/index.html",
     preview: "Explore Bukidnon",
     previewDetail: "Search locations · explore the map"
   }
@@ -178,9 +178,9 @@ function activityPreview(activity) {
 
   if (activity.art === "photo-table") {
     return `<div class="preview-image-grid">
-      <img src="activity4/images/dong1.png" alt="" loading="lazy" />
-      <img src="activity4/images/dong2.png" alt="" loading="lazy" />
-      <img src="activity4/images/dong3.png" alt="" loading="lazy" />
+      <img src="activty1/activity4/images/dong1.png" alt="" loading="lazy" />
+      <img src="activty1/activity4/images/dong2.png" alt="" loading="lazy" />
+      <img src="activty1/activity4/images/dong3.png" alt="" loading="lazy" />
       <span class="preview-image-label">A table of pictures</span>
     </div>`;
   }

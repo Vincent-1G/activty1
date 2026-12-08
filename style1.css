@@ -244,10 +244,10 @@ h1, h2, h3, p { margin-top: 0; }
 .preview-detail { margin-top: 10px; color: #77766f; font-size: 8px; }
 .preview-fruit { margin-top: 15px; color: #8d674c; font-size: 7px; letter-spacing: .08em; }
 .preview-site-links { margin-top: 17px; color: #ebe5d6; font-size: 7px; letter-spacing: .12em; }
-.photo-list { color: #fff; background: linear-gradient(90deg, rgba(34,32,28,.76), rgba(34,32,28,.12)), url("activity4/images/images (2).jpg") center 48% / cover; }
+.photo-list { color: #fff; background: linear-gradient(90deg, rgba(34,32,28,.76), rgba(34,32,28,.12)), url("activty1/activity4/images/images (2).jpg") center 48% / cover; }
 .photo-list .preview-main, .service-site .preview-main { color: white; }
 .photo-list .preview-detail, .service-site .preview-detail { color: rgba(255,255,255,.77); }
-.service-site { color: #fff; background: linear-gradient(90deg, rgba(29,31,29,.78), rgba(29,31,29,.2)), url("activity4/images/images 7.png") center / cover; }
+.service-site { color: #fff; background: linear-gradient(90deg, rgba(29,31,29,.78), rgba(29,31,29,.2)), url("activty1/activity4/images/images 7.png") center / cover; }
 .preview-image-grid { position: relative; display: grid; height: 100%; grid-template-columns: repeat(3, 1fr); gap: 5px; overflow: hidden; }
 .preview-image-grid img { width: 100%; height: 100%; object-fit: cover; background: #d5d0c4; }
 .preview-image-label { position: absolute; right: 8px; bottom: 8px; padding: 7px 9px; color: #fff; background: rgba(32,33,31,.73); font-family: var(--serif); font-size: 12px; }
