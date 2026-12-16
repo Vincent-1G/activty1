@@ -169,9 +169,11 @@ function showPortraitWhenReady() {
   if (portraitImage.naturalWidth > 0) portraitFrame.classList.add("has-photo");
 }
 
-portraitImage.addEventListener("load", showPortraitWhenReady);
-portraitImage.addEventListener("error", () => portraitFrame.classList.remove("has-photo"));
-showPortraitWhenReady();
+if (portraitImage && portraitFrame) {
+  portraitImage.addEventListener("load", showPortraitWhenReady);
+  portraitImage.addEventListener("error", () => portraitFrame.classList.remove("has-photo"));
+  showPortraitWhenReady();
+}
 
 function activityPreview(activity) {
   const number = String(activity.number).padStart(2, "0");

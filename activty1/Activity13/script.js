@@ -40,8 +40,8 @@ const locations = [
 
     {
         id: "3",
-        name: "Our Lady of Immaculate Conception Parish Church",
-        description: "Roman Catholic church..",
+        name: "Manolo Fortich Church (Our Lady of Immaculate Conception Parish)",
+        description: "Roman Catholic parish church in Manolo Fortich.",
         lat: 8.368593888447721,
         lng: 124.86579096119075,
         zoom: 18,
@@ -90,72 +90,32 @@ const locations = [
 
     {
         id: "8",
-        name: "Maluko",
-        description: "Community location in Maluko, Manolo Fortich.",
-        lat: 8.3752947,
-        lng: 124.955762,
+        name: "Barangay Alae, Manolo Fortich",
+        description: "Approximate pin for Barangay Alae, Manolo Fortich, Bukidnon.",
+        lat: 8.4226348,
+        lng: 124.81425,
         zoom: 14,
         type: "landmark"
     },
 
     {
         id: "9",
-        name: "Santiago",
-        description: "Community location in Santiago, Manolo Fortich.",
-        lat: 8.4366987,
-        lng: 124.9961035,
-        zoom: 14,
+        name: "Manolo Fortich Municipal Police Station",
+        description: "Municipal police station along Sayre Highway in Tankulan.",
+        lat: 8.3695445,
+        lng: 124.8680586,
+        zoom: 18,
         type: "landmark"
     },
 
     {
         id: "10",
-        name: "Kalugmanan",
-        description: "Community location in Kalugmanan, Manolo Fortich.",
-        lat: 8.2775977,
-        lng: 124.8609549,
-        zoom: 14,
+        name: "Manolo Fortich Fire Station",
+        description: "Fire station along Sayre Highway in Tankulan.",
+        lat: 8.3693533,
+        lng: 124.8679534,
+        zoom: 18,
         type: "landmark"
-    },
-
-    {
-        id: "11",
-        name: "San Miguel",
-        description: "Community location in San Miguel, Manolo Fortich.",
-        lat: 8.3892787,
-        lng: 124.8354203,
-        zoom: 14,
-        type: "landmark"
-    },
-
-    {
-        id: "12",
-        name: "Dahilayan",
-        description: "Community location in Dahilayan, Manolo Fortich.",
-        lat: 8.2194543,
-        lng: 124.8518877,
-        zoom: 14,
-        type: "landmark"
-    },
-
-    {
-        id: "13",
-        name: "Dahilayan Gardens and Resort",
-        description: "Resort in Dahilayan, Manolo Fortich.",
-        lat: 8.2112328,
-        lng: 124.8589432,
-        zoom: 16,
-        type: "landmark"
-    },
-
-    {
-        id: "14",
-        name: "Zone 1, Alae",
-        description: "Approximate pin for Zone 1 in Alae, Manolo Fortich, Bukidnon.",
-        lat: 8.4226348,
-        lng: 124.81425,
-        zoom: 16,
-        type: "personal"
     },
 
 ];
